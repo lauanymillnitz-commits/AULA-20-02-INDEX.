@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: bisque;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+header {
+  width: 97vw;
+  height: 10vh;
+  background-color: rgb(85, 45, 52);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 10px;
+}
+nav {
+  width: 94vw;
+  height: 4vh;
+  background-color: rgb(59, 24, 30);
+}
+main{
+   display: flex;
+   height: 70vh;
+   width: 97vw;
+   background-color: rgb(58, 27, 27);
+   margin-top: 10px;
+   align-items: end;
+  justify-content: space-between;
+  padding: 60px;
+  margin: 20px;
+}
+section{
+  display: flex;
+  height: 55vh;
+  width: 60vw;
+  background-color: rgb(122, 72, 74);
+    margin-top: 10px;
+   align-items: end;
+  justify-content: center;
+  padding: 20px;
+}
+div{
+    display: flex;
+    flex-direction: column;
+    height: 45vh;
+    width: 60vw;
+    background-color: rgb(63, 36, 36);
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.articleum{
+    display: flex;
+    height: 6vh;
+    width: 40vw;
+    background-color: rgb(107, 46, 46); 
+}
+.articledois{
+    display: flex;
+    height: 14vh;
+    width: 40vw;
+    background-color: rgb(175, 95, 95);
+}
+aside{
+    display: flex;
+  height: 55vh;
+  width: 25vw;
+  background-color: rgb(121, 51, 63);
+}
+footer{
+    width: 97vw;
+  height: 10vh;
+  background-color: rgb(85, 45, 52);
+}
